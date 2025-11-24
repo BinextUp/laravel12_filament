@@ -10,10 +10,17 @@ class ListDepartaments extends ListRecords
 {
     protected static string $resource = DepartamentResource::class;
 
-    protected function getHeaderActions(): array
+     protected function getHeaderActions(): array
     {
         return [
-            CreateAction::make(),
+            CreateAction::make()
+                ->label('Nuevo Departamento')
+                ->color('success')
+                ->icon('heroicon-o-plus'),            
         ];
+    }
+    public function getBreadcrumb(): ?string
+    {
+        return 'Listado de Departamentos'; 
     }
 }

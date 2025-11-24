@@ -13,7 +13,14 @@ class ListTimesheets extends ListRecords
     protected function getHeaderActions(): array
     {
         return [
-            CreateAction::make(),
+            CreateAction::make()
+                ->label('Nueva Hoja de Tiempo')
+                ->color('success')
+                ->icon('heroicon-o-plus'),            
         ];
+    }
+    public function getBreadcrumb(): ?string
+    {
+        return 'Listado de Hojas de Tiempo'; 
     }
 }

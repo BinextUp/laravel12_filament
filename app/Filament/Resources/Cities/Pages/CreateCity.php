@@ -8,7 +8,7 @@ use Filament\Resources\Pages\CreateRecord;
 class CreateCity extends CreateRecord
 {
     protected static string $resource = CityResource::class;
-     public function getHeading():  string
+    public function getHeading():  string
     {
         return 'Nueva Ciudad';
     }
@@ -21,7 +21,7 @@ class CreateCity extends CreateRecord
         return 'Nueva Ciudad'; 
     }
 
-     protected function getFormActions(): array
+    protected function getFormActions(): array
     {
         $actions = parent::getFormActions();
 

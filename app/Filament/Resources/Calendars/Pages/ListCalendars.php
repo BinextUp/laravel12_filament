@@ -13,7 +13,14 @@ class ListCalendars extends ListRecords
     protected function getHeaderActions(): array
     {
         return [
-            CreateAction::make(),
+            CreateAction::make()
+                ->label('Nuevo Calendario')
+                ->color('success')
+                ->icon('heroicon-o-plus'),            
         ];
+    }
+    public function getBreadcrumb(): ?string
+    {
+        return 'Listado de Calendarios'; 
     }
 }

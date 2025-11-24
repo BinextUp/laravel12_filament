@@ -19,6 +19,8 @@ class TimesheetResource extends Resource
     protected static ?string $model = Timesheet::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static ?string $navigationLabel = 'Hoja de Tiempo';
+    protected static ?string $pluralModelLabel = 'Hojas de Tiempo';
 
     public static function form(Schema $schema): Schema
     {

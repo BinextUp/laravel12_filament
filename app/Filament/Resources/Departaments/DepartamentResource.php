@@ -19,6 +19,8 @@ class DepartamentResource extends Resource
     protected static ?string $model = Departament::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::BuildingOffice;
+    protected static ?string $navigationLabel = 'Departamento';
+    protected static ?string $pluralModelLabel = 'Departamentos';
 
     public static function form(Schema $schema): Schema
     {
